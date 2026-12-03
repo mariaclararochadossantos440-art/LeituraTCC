@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>Leitura | Produtos</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body data-pagina="produtos">
+    <header></header>
+    <main class="conteudo secao">
+        <section class="promocoes">
+            <div class="painel grande"><span class="etiqueta">OFERTAS DA SEMANA</span>
+                <h2>Semana do Livro Digital</h2>
+                <p>Encontre sua próxima história favorita.</p><a class="botao" href="#catalogo">Confira as ofertas</a>
+            </div>
+            <div class="painel"><b>Clássicos imperdíveis</b>
+                <p>Histórias que atravessam gerações</p>
+            </div>
+            <div class="painel"><b>Descubra novos mundos</b>
+                <p>Livros para todos os leitores</p>
+            </div>
+        </section>
+        <section class="catalogo" id="catalogo">
+            <aside class="filtros"></aside>
+            <div>
+                <div class="titulo">
+                    <h2>Mais Vendidos</h2><select aria-label="Ordenar livros">
+                        <option value="padrao">Relevância</option>
+                        <option value="preco">Menor preço</option>
+                    </select>
+                </div>
+                <div class="livros"></div>
+            </div>
+        </section>
+    </main>
+    <footer></footer>
+    <script src="app.js"></script>
+</body>
+
+</html>

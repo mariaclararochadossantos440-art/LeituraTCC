@@ -1,0 +1,520 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background: #faf9f7;
+    color: #202344;
+    font: 15px Arial, sans-serif;
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+button,
+input,
+textarea,
+select {
+    font: inherit;
+}
+
+button {
+    cursor: pointer;
+}
+
+header,
+footer {
+    background: #20254e;
+    color: white;
+}
+
+.conteudo {
+    max-width: 1200px;
+    margin: auto;
+    padding: 0 32px;
+}
+
+.topo {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    padding: 20px 0;
+}
+
+.logo {
+    font: bold 27px Georgia;
+    letter-spacing: 3px;
+}
+
+.logo small {
+    display: block;
+    font: 9px Arial;
+    letter-spacing: 4px;
+}
+
+.pesquisa {
+    flex: 1;
+    border: 0;
+    border-radius: 30px;
+    padding: 11px 20px;
+    min-width: 0;
+}
+
+.menu {
+    display: flex;
+    gap: 22px;
+    align-items: center;
+    font-size: 13px;
+}
+
+.menu a:hover,
+.ativo {
+    color: #91a9ff;
+}
+
+.categorias {
+    background: #2b3165;
+}
+
+.categorias .conteudo {
+    display: flex;
+    justify-content: space-between;
+    gap: 15px;
+    padding-top: 12px;
+    padding-bottom: 12px;
+    font-size: 12px;
+    color: #e4e5f0;
+    overflow: auto;
+    white-space: nowrap;
+}
+
+.categorias a:last-child {
+    color: #ffd477;
+}
+
+.destaque {
+    background: #20254e;
+    color: white;
+}
+
+.destaque .conteudo {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 45px;
+    padding-top: 45px;
+    padding-bottom: 45px;
+}
+
+.destaque h1 {
+    font-size: 44px;
+    line-height: 1.08;
+    margin: 15px 0;
+}
+
+.destaque h1 span {
+    color: #648cff;
+}
+
+.destaque p {
+    color: #d3d7eb;
+    line-height: 1.6;
+}
+
+.destaque img {
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+    border-radius: 18px;
+}
+
+.etiqueta {
+    background: #4b6ee0;
+    color: white;
+    font-size: 11px;
+    padding: 6px 10px;
+    letter-spacing: 1px;
+}
+
+.botao {
+    display: inline-block;
+    border: 0;
+    background: #4d70df;
+    color: white;
+    padding: 13px 22px;
+    border-radius: 4px;
+    font-weight: bold;
+}
+
+.botao.secundario {
+    background: transparent;
+    border: 1px solid #69729d;
+    margin-left: 10px;
+}
+
+.beneficios,
+.estatisticas {
+    background: #f0ece3;
+}
+
+.beneficios .conteudo,
+.estatisticas .conteudo {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    text-align: center;
+    padding-top: 24px;
+    padding-bottom: 24px;
+    gap: 16px;
+}
+
+.beneficios b {
+    display: block;
+    font-size: 13px;
+}
+
+.beneficios small {
+    font-size: 11px;
+    color: #666;
+}
+
+.secao {
+    padding-top: 30px;
+    padding-bottom: 40px;
+}
+
+.titulo {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+}
+
+.titulo a {
+    color: #4d70df;
+    font-size: 13px;
+}
+
+h2 {
+    font: bold 27px Georgia;
+    margin: 0 0 20px;
+}
+
+.livros {
+    display: grid;
+    grid-template-columns: repeat(6, minmax(0, 1fr));
+    gap: 16px;
+}
+
+.livro {
+    background: white;
+    border: 1px solid #eeece8;
+    border-radius: 8px;
+    overflow: hidden;
+    position: relative;
+    padding: 8px;
+}
+
+.livro img {
+    width: 100%;
+    height: 190px;
+    object-fit: cover;
+    border-radius: 5px;
+}
+
+.livro h3 {
+    font-size: 14px;
+    margin: 10px 0 5px;
+}
+
+.livro p {
+    font-size: 12px;
+    color: #777;
+    margin: 5px 0;
+}
+
+.livro strong {
+    color: #4867cf;
+    font-size: 15px;
+}
+
+.livro button {
+    display: block;
+    width: 100%;
+    margin-top: 9px;
+    border: 1px solid #dce2f8;
+    background: #f2f5ff;
+    color: #344fba;
+    border-radius: 4px;
+    padding: 7px;
+    font-size: 12px;
+}
+
+.oferta {
+    position: absolute;
+    top: 15px;
+    left: 15px;
+    background: #198754;
+    color: white;
+    font-size: 10px;
+    padding: 4px 7px;
+    border-radius: 3px;
+}
+
+.promocoes {
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    gap: 12px;
+    margin-bottom: 30px;
+}
+
+.painel {
+    background: linear-gradient(90deg, #11152cdd, #11152c55), url('https://images.unsplash.com/photo-1507842217343-583bb7270b66?w=1200&auto=format&fit=crop') center/cover;
+    color: white;
+    border-radius: 8px;
+    padding: 30px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+    min-height: 110px;
+}
+
+.painel.grande {
+    grid-row: span 2;
+    min-height: 250px;
+}
+
+.painel h2 {
+    margin: 8px 0;
+}
+
+.catalogo {
+    display: grid;
+    grid-template-columns: 190px 1fr;
+    gap: 25px;
+}
+
+.filtros {
+    background: white;
+    border: 1px solid #e6e5e2;
+    padding: 15px;
+    align-self: start;
+}
+
+.filtros h3 {
+    background: #20254e;
+    color: white;
+    padding: 12px;
+    margin: -15px -15px 15px;
+}
+
+.filtros button {
+    display: block;
+    width: 100%;
+    text-align: left;
+    border: 0;
+    background: white;
+    padding: 10px;
+    color: #30334f;
+}
+
+.filtros button.selecionado {
+    background: #e1ebff;
+    color: #2448a2;
+}
+
+.catalogo .livros {
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+}
+
+.sobre {
+    background: linear-gradient(#15193688, #15193688), url('https://images.unsplash.com/photo-1521587760476-6c12a4b040da?w=1500&auto=format&fit=crop') center/cover;
+    color: white;
+    text-align: center;
+    padding: 85px 20px;
+}
+
+.sobre h1 {
+    font: bold 48px Georgia;
+    margin: 15px;
+}
+
+.estatisticas strong {
+    display: block;
+    font: bold 28px Georgia;
+}
+
+.estatisticas small {
+    color: #666;
+}
+
+.contato {
+    text-align: center;
+    padding: 32px 0;
+}
+
+.grade-contato {
+    display: grid;
+    grid-template-columns: 1fr 2fr 1fr;
+    gap: 35px;
+    align-items: center;
+}
+
+.grade-contato img {
+    width: 100%;
+    height: 230px;
+    object-fit: cover;
+    border-radius: 30px;
+}
+
+.contato form {
+    display: grid;
+    gap: 14px;
+}
+
+.contato input:not([type=checkbox]),
+textarea {
+    width: 100%;
+    border: 1px solid #dededc;
+    background: transparent;
+    border-radius: 4px;
+    padding: 14px;
+}
+
+.contato textarea {
+    height: 130px;
+    resize: vertical;
+}
+
+.contato label {
+    font-size: 12px;
+}
+
+.contato button {
+    background: #292e67;
+}
+
+footer .conteudo {
+    padding-top: 22px;
+    padding-bottom: 22px;
+}
+
+footer .detalhes {
+    display: flex;
+    justify-content: space-between;
+    gap: 15px;
+    font-size: 12px;
+    color: #d4d7e9;
+}
+
+footer h4 {
+    margin: 0 0 12px;
+}
+
+.vazio {
+    grid-column: 1/-1;
+    padding: 30px;
+    text-align: center;
+}
+
+.carrinho {
+    background: none;
+    border: 0;
+    color: white;
+    font-size: 20px;
+}
+
+select {
+    padding: 8px;
+    border: 1px solid #ddd;
+    background: white;
+    color: #333;
+}
+
+@media(max-width:850px) {
+    .topo {
+        flex-wrap: wrap;
+        gap: 12px;
+    }
+
+    .menu {
+        width: 100%;
+        justify-content: space-between;
+    }
+
+    .destaque .conteudo {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+    .destaque h1 {
+        font-size: 34px;
+    }
+
+    .livros,
+    .catalogo .livros {
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+    .catalogo {
+        grid-template-columns: 1fr;
+    }
+
+    .filtros button {
+        display: inline-block;
+        width: auto;
+    }
+
+    .grade-contato {
+        grid-template-columns: 1fr;
+    }
+
+    .grade-contato img {
+        display: none;
+    }
+
+    .promocoes {
+        grid-template-columns: 1fr;
+    }
+
+    .painel.grande {
+        grid-row: auto;
+    }
+
+    .conteudo {
+        padding-left: 18px;
+        padding-right: 18px;
+    }
+}
+
+@media(max-width:480px) {
+
+    .livros,
+    .catalogo .livros {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .beneficios .conteudo,
+    .estatisticas .conteudo {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .destaque img {
+        height: 210px;
+    }
+
+    .livro img {
+        height: 160px;
+    }
+
+    footer .detalhes {
+        flex-direction: column;
+    }
+
+    .titulo {
+        flex-wrap: wrap;
+    }
+}
